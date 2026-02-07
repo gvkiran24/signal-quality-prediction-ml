@@ -1,0 +1,14 @@
+# Virtual environment
+signal_env/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Data & outputs (optional – keep if needed)
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
